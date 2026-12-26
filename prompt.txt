@@ -1,0 +1,1 @@
+Build a fresh entry for the make.fun bounty "Hamster vs. Croissant: The Wordless Rescue": one wordless comedy picture of a tiny determined hamster dragging a giant bakery croissant across a cozy kitchen counter. Program in a new repo writes a 1024x1024 PNG (<=1 MiB) to /output/entry.png. Pure-Python rasterizer, no PIL. No text in the image.
